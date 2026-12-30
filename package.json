@@ -57,7 +57,7 @@
 	},
 	"dependencies": {
 		"pretty-bytes": "^7.2.0",
-		"systeminformation": "^6.3.2"
+		"systeminformation": "^6.4.1"
 	},
 	"devDependencies": {
 		"@types/node": "^26.6.12",
